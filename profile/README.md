@@ -2,7 +2,7 @@
 
 <br>
 
-<img src="https://github.com/ilmContrib/.github/assets/logo.jpg" alt="ilmBV" width="96" />
+<img src="https://github.com/ilmContrib/.github/ilmbv.jpg" alt="ilmBV" width="96" />
 
 <br><br>
 
