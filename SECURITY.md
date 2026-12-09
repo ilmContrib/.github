@@ -11,7 +11,6 @@ Please **do not** open a public issue for security vulnerabilities.
 Instead, report them privately by emailing:
 
 **security@ilmbv.work**  
-*(replace with your real contact email)*
 
 Include as much detail as possible so we can investigate quickly.
 
